@@ -2,7 +2,9 @@
     <body>
         <h1>Introduction to making scripts</h1>
         <h2> Starting Off </h2>
-        
+<h5>DISCLAIMER</h5>
+<p>do NOT use random scripts without them being verified by a person who made this repo</p>        
+
 <p>First off, you want to make a new folder in res/scripts/ and call it your script's name
 Make a new file in that folder, call it "index.py",
 Nice! now you have a empty script, you can start off with making a simple print</p>
@@ -10,7 +12,6 @@ Nice! now you have a empty script, you can start off with making a simple print<
 
 ```
 # this just prints Hello World to the terminal/py console, it doesn't do anything other than that
-# (do not use random scripts without them being verified)`
 print("Hello World!")
 ```
  
