@@ -1,7 +1,7 @@
 <link href="https://www.pastebin.com/themes/pastebin/css/geshi/light/python.css?694707f98000ed24d865" rel="stylesheet">
 <html>
     <body>
-        <h1>Introduction to making scripts</h2>
+        <h1>Introduction to making scripts</h1>
         <h2>
             First off, you want to make a new folder in res/scripts/ and call it your script's name
             Make a new file in that folder, call it "index.py",
