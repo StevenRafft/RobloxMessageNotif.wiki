@@ -14,7 +14,16 @@ print("Hello World!")
 ```
  
 
-<p>Now, if you get a message, it wont work, well that's because we haven't added it to the config yet
+<p>Now, if you get a message, The script wont work/start, well that's because we haven't added it to the config yet
 to do that, Go into your config.jsonc file, add your script in like this</p>
+
+```
+        "scripts": {
+            // false means its disabled, if it's true, then it's enabled
+            "my_epic_script": true
+        }
+```
+<h2>Not Working?</h2>
+<p>If your script still doesn't work/start, make sure the value is true, you have saved both file<p>
     </body>
 </html>
