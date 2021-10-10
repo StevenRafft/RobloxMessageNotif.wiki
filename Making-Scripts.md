@@ -8,7 +8,7 @@
             Nice! now you have a empty script, you can start off with making a simple print
         </p>
       
-        `print("Hello World!")`
+        `print("Hello World!")```
 
         <p>
             Now, if you get a message, it wont work, well that's because we haven't added it to the config yet
