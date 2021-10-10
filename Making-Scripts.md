@@ -9,7 +9,7 @@ Nice! now you have a empty script, you can start off with making a simple print<
 
 
 ```
-# this just prints Hello World to the terminal/py console, it doesn't do anything other than that
+# this just prints Hello World to the terminal/python console, it doesn't do anything other than that
 print("Hello World!")
 ```
  
@@ -18,12 +18,12 @@ print("Hello World!")
 to do that, Go into your config.jsonc file, add your script in like this</p>
 
 ```
-        "scripts": {
-            // false means its disabled, if it's true, then it's enabled
-            "my_epic_script": true
-        }
+"scripts": {
+    // false means its disabled, if it's true, then it's enabled
+    "my_epic_script": true
+}
 ```
-<h2>Not Working?</h2>
+<h2>Not working?</h2>
 <p>If your script still doesn't work/start, make sure the value is true, you have saved both file<p>
     </body>
 </html>
