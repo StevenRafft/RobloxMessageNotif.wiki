@@ -9,10 +9,10 @@
             Nice! now you have a empty script, you can start off with making a simple print, save the file!
         </p>
 
-        `"scripts": {
-            // false means its disabled, if it's true, then its enabled
-            "my_epic_script": true
-        }`
+`        "scripts": {`
+            `// false means its disabled, if it's true, then its enabled`
+            `"my_epic_script": true`
+        `}`
         
         <p>
             Now, if you get a message, it wont work, well that's because we haven't added it to the config yet
