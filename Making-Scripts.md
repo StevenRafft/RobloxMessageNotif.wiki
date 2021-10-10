@@ -5,7 +5,12 @@
         <p>
             First off, you want to make a new folder in res/scripts/ and call it your script's name
             Make a new file in that folder, call it "index.py",
-            Nice! now you have a empty script, you can start off with making a simple print, save the file!
+            Nice! now you have a empty script, you can start off with making a simple print
+        </p>
+      
+        `print("Hello World!")`
+
+        <p>
             Now, if you get a message, it wont work, well that's because we haven't added it to the config yet
             to do that, We'll fix that in STARTING-YOUR-SCRIPT
         </p>
