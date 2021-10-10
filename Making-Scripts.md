@@ -8,9 +8,11 @@ Make a new file in that folder, call it "index.py",
 Nice! now you have a empty script, you can start off with making a simple print</p>
 
 
-```# this just prints Hello World to the terminal/py console, it doesn't do anything other than that
+```
+# this just prints Hello World to the terminal/py console, it doesn't do anything other than that
 # (do not use random scripts without them being verified)`
-print("Hello World!")```
+print("Hello World!")
+```
  
 
 <p>Now, if you get a message, it wont work, well that's because we haven't added it to the config yet
