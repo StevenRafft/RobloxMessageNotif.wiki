@@ -8,10 +8,11 @@
             Make a new file in that folder, call it "index.py",
             Nice! now you have a empty script, you can start off with making a simple print, save the file!
         </p>
-        
-        <div class="source" style="font-size: px; line-height: px;">
-            <ol class="python"><li class="li1"><div class="de1"><span class="kw1">print</span><span class="br0">(</span><span class="st0">"my epic script just ran"</span><span class="br0">)</span></div></li>
-        </ol></div>
+
+        `"scripts": {
+            // false means its disabled, if it's true, then its enabled
+            "my_epic_script": true
+        }`
         
         <p>
             Now, if you get a message, it wont work, well that's because we haven't added it to the config yet
