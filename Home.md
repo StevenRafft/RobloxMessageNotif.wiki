@@ -4,5 +4,5 @@
 <h1>DISCLAIMER</h1>
 <p>do NOT use random scripts without them being verified by a admin</p>
 <h1>Verified Scripts</h1>
-discord_webhook by [jackssrt](https://www.github.com/jackssrt)
+discord_webhook by https://www.github.com/jackssrt
 </html>
