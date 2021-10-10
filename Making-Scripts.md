@@ -1,7 +1,7 @@
 <html>
     <body>
         <h1>Introduction to making scripts</h1>
-        <h2> Starting Off <h2>
+        <h2> Starting Off </h2>
             First off, you want to make a new folder in res/scripts/ and call it your script's name
             Make a new file in that folder, call it "index.py",
             Nice! now you have a empty script, you can start off with making a simple print
