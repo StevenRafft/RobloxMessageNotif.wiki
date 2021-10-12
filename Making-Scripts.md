@@ -24,4 +24,4 @@ to do that, Go into your config.jsonc file, add your script in like this
 ```
 
 <h3>Not working still?</h2>
-<p>If your script still doesn't work/start, make sure the value is true, you have saved both of the files</p>
+<p>If your script still doesn't work/start, make sure the value is true, you have saved both of the files, have got a message</p>
