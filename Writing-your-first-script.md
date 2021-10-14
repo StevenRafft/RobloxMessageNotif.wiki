@@ -1,4 +1,3 @@
-# Writing your first script
 First off you want to make a new folder in `res/scripts/` and call it your script's name,\
 Make a new file in that folder, call it `index.py`.\
 Nice! Now you that have an empty script, you can start with a simple print.
